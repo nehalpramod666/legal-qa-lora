@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What is the difference between a contract and an agreement?",
+    "answer": "An agreement is any mutual understanding between two or more parties, but it is not necessarily legally binding. A contract is a specific type of agreement that meets legal requirements \u2014 offer, acceptance, consideration, and mutual intent to be bound \u2014 making it enforceable in court."
+  },
+  {
+    "question": "What is consideration in contract law?",
+    "answer": "Consideration is something of value exchanged between parties to a contract, such as money, goods, services, or a promise to act or refrain from acting. It is a required element for a contract to be legally enforceable in most common law jurisdictions."
+  },
+  {
+    "question": "What does 'breach of contract' mean?",
+    "answer": "A breach of contract occurs when one party fails to fulfill their obligations under the terms of a valid contract, whether by not performing at all, performing late, or performing incompletely. The non-breaching party may be entitled to remedies such as damages or specific performance."
+  },
+  {
+    "question": "What is the difference between civil law and criminal law?",
+    "answer": "Civil law deals with disputes between private parties, such as individuals or organizations, typically resulting in monetary damages or specific performance. Criminal law involves offenses against the state or public, prosecuted by the government, and can result in penalties like fines or imprisonment."
+  },
+  {
+    "question": "What is a tort?",
+    "answer": "A tort is a civil wrong that causes harm or loss to another person, giving rise to legal liability. Common examples include negligence, defamation, and trespass. The injured party can typically sue for damages to compensate for the harm suffered."
+  },
+  {
+    "question": "What is the statute of limitations?",
+    "answer": "A statute of limitations is a law that sets the maximum time period after an event within which legal proceedings must be initiated. Once this period expires, claims are generally barred, though the exact time limits vary by jurisdiction and type of case."
+  },
+  {
+    "question": "What is intellectual property?",
+    "answer": "Intellectual property refers to creations of the mind, such as inventions, literary and artistic works, designs, and symbols, that are protected by law. Common forms include patents, copyrights, trademarks, and trade secrets."
+  },
+  {
+    "question": "What is the difference between a patent and a trademark?",
+    "answer": "A patent protects inventions, granting the inventor exclusive rights to make, use, or sell the invention for a limited time. A trademark protects brand identifiers like names, logos, or slogans that distinguish goods or services from competitors."
+  },
+  {
+    "question": "What is 'at-will employment'?",
+    "answer": "At-will employment means either the employer or the employee can terminate the employment relationship at any time, for any legal reason, without prior notice. Exceptions exist for terminations that violate anti-discrimination laws or public policy."
+  },
+  {
+    "question": "What is wrongful termination?",
+    "answer": "Wrongful termination occurs when an employee is fired for illegal reasons, such as discrimination based on protected characteristics, retaliation for whistleblowing, or in violation of an employment contract."
+  },
+  {
+    "question": "What is the purpose of a non-disclosure agreement (NDA)?",
+    "answer": "An NDA is a legal contract that establishes a confidential relationship between parties, restricting them from disclosing specified sensitive information shared during business dealings, negotiations, or employment."
+  },
+  {
+    "question": "What is negligence in tort law?",
+    "answer": "Negligence is a failure to exercise the level of care that a reasonably prudent person would exercise in similar circumstances, resulting in harm to another. To prove negligence, a plaintiff must show duty, breach, causation, and damages."
+  },
+  {
+    "question": "What is the difference between a misdemeanor and a felony?",
+    "answer": "A misdemeanor is a less serious crime, typically punishable by fines or up to one year in jail. A felony is a more serious crime that can result in imprisonment for more than one year and often carries additional long-term consequences, such as loss of certain civil rights."
+  },
+  {
+    "question": "What is due process?",
+    "answer": "Due process is a constitutional guarantee that the government must respect all legal rights owed to a person, ensuring fair treatment through the normal judicial system, especially as a citizen's entitlement before depriving them of life, liberty, or property."
+  },
+  {
+    "question": "What is a power of attorney?",
+    "answer": "A power of attorney is a legal document that grants one person the authority to act on behalf of another in legal, financial, or medical matters, according to the scope defined in the document."
+  },
+  {
+    "question": "What is the difference between a will and a trust?",
+    "answer": "A will is a legal document that specifies how a person's assets should be distributed after death and only takes effect upon death. A trust is a legal arrangement where assets are held and managed by a trustee for beneficiaries, and can take effect during the grantor's lifetime or after death."
+  },
+  {
+    "question": "What is probate?",
+    "answer": "Probate is the legal process through which a deceased person's estate is administered, including validating their will, paying off debts and taxes, and distributing remaining assets to beneficiaries under court supervision."
+  },
+  {
+    "question": "What is a class action lawsuit?",
+    "answer": "A class action lawsuit is a legal proceeding in which a group of people with similar claims against the same defendant sue collectively as a single plaintiff class, allowing for more efficient resolution of common legal issues."
+  },
+  {
+    "question": "What is the difference between mediation and arbitration?",
+    "answer": "Mediation involves a neutral third party helping disputing parties reach a voluntary, non-binding agreement. Arbitration involves a neutral third party making a binding decision after hearing both sides, similar to a private trial."
+  },
+  {
+    "question": "What is force majeure in contracts?",
+    "answer": "Force majeure is a contract clause that relieves parties from performing their obligations when extraordinary events beyond their control occur, such as natural disasters, war, or other unforeseeable circumstances."
+  },
+  {
+    "question": "What is a fiduciary duty?",
+    "answer": "A fiduciary duty is a legal obligation for one party to act in the best interest of another, typically arising in relationships involving trust, such as between a trustee and beneficiary, or a corporate director and shareholders."
+  },
+  {
+    "question": "What is the difference between a subpoena and a summons?",
+    "answer": "A summons notifies a person that a lawsuit has been filed against them and requires them to respond or appear in court. A subpoena is a court order requiring a person to testify or produce documents/evidence relevant to a legal proceeding."
+  },
+  {
+    "question": "What is double jeopardy?",
+    "answer": "Double jeopardy is a legal principle that prevents a person from being tried twice for the same offense after an acquittal or conviction, protecting individuals from repeated prosecution attempts by the state."
+  },
+  {
+    "question": "What is an injunction?",
+    "answer": "An injunction is a court order that requires a party to do or refrain from doing a specific act. It is often used to prevent harm before it occurs or to stop an ongoing harmful activity."
+  },
+  {
+    "question": "What is the difference between joint tenancy and tenancy in common?",
+    "answer": "Joint tenancy includes a right of survivorship, meaning if one owner dies, their share automatically passes to the surviving owners. Tenancy in common allows owners to hold unequal shares, and each owner's share passes to their heirs, not automatically to co-owners, upon death."
+  },
+  {
+    "question": "What is liability insurance?",
+    "answer": "Liability insurance provides financial protection against claims resulting from injuries or damage to other people or property, covering legal costs and payouts if the insured party is found responsible."
+  },
+  {
+    "question": "What is the burden of proof in a criminal trial?",
+    "answer": "In a criminal trial, the burden of proof lies with the prosecution, who must prove the defendant's guilt beyond a reasonable doubt, the highest standard of proof in the legal system, reflecting the serious consequences of a criminal conviction."
+  },
+  {
+    "question": "What is the burden of proof in a civil trial?",
+    "answer": "In most civil trials, the plaintiff must prove their case by a preponderance of the evidence, meaning it is more likely than not that their claims are true. This is a lower standard than the beyond-a-reasonable-doubt standard used in criminal cases."
+  },
+  {
+    "question": "What is an easement?",
+    "answer": "An easement is a legal right to use another person's land for a specific purpose, such as accessing a road or utility lines, without owning the property itself."
+  },
+  {
+    "question": "What is the difference between copyright and trademark infringement?",
+    "answer": "Copyright infringement involves unauthorized use of a copyrighted creative work, such as text, music, or images. Trademark infringement involves unauthorized use of a protected brand identifier, like a name or logo, in a way that causes consumer confusion about the source of goods or services."
+  }
+]
